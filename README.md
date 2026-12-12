@@ -8,7 +8,7 @@
 
 TrimUI Brick Pro TG4040 · StockOS 1.1.1 · ARM64 · Release candidate 0.8 RC8
 
-**[Download SafeOff RC8 for StockOS (.zip)](https://github.com/Bigfjsh/SafeOff/releases/download/v0.8-cp06-rc8/SafeOff-StockOS-0.8-CP06-RC8.zip)**
+**[lastest Releases (.zip)][(https://github.com/Bigfjsh/SafeOff/releases/download/v0.8-cp06-rc8/SafeOff-StockOS-0.8-CP06-RC8.zip)](https://github.com/Bigfjsh/SafeOff/releases)**
 
 [Tiếng Việt](docs/README.vi.md) · [Install](#install) · [Release notes](https://github.com/Bigfjsh/SafeOff/releases/tag/v0.8-cp06-rc8) · [Build your own](BUILD.md)
 
