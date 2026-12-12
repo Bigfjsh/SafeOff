@@ -1,0 +1,10 @@
+/build/
+__pycache__/
+/ui-font-metrics.h
+/BrickPro-IRQ-Split/irq-panel
+/BrickPro-IRQ-Split/CORE-SHA256SUMS
+/BrickPro-IRQ-Split/panel.bmp
+/BrickPro-IRQ-Split/states.bmp
+/BrickPro-IRQ-Split/report-font.bmp
+**/protection-settings.txt
+**/reboot-logs/

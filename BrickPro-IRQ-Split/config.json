@@ -1,0 +1,6 @@
+{
+  "label": "SafeOff",
+  "icon": "icon.png",
+  "launch": "launch.sh",
+  "useswap": 0
+}
